@@ -48,8 +48,6 @@
     "emoji": "🦀",
     "note": "头铁勇士，越陷越深",
     "wide": true,
-    "skills": [
-      { "name": "Rust", "note": "学 Rust，掉头发，涨工资（大概）" }
-    ]
+    "skills": [{ "name": "Rust", "note": "学 Rust，掉头发，涨工资（大概）" }]
   }
 ]

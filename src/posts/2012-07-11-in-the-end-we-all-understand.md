@@ -2,7 +2,7 @@
 title: 最后的最后，我们都懂了
 description: 最后的最后，我们都懂了
 date: 2012-07-11
-categories: 
+categories:
   - thinking
 ---
 

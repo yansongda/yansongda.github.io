@@ -47,7 +47,6 @@ $domain = stristr($email, 'd');
 echo "stristr 测试结果 $domain"; // Da@yanda.net.cn
 ```
 
-
 ## strstr 和 substr 的区别
 
 `strstr` 是匹配后截取。
@@ -64,8 +63,8 @@ $domain = substr($email,-7);
 echo "substr 测试结果 $domain";// .net.cn
 ```
 
-
 **把这个几个字符串截取函数搞明白了，在开发时可以省不少事。**
 
 ---
+
 摘自：互联网

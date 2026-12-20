@@ -2,7 +2,7 @@
 title: php编译 Don’t know how to define struct flock on this system 解决办法
 description: php编译 Don’t know how to define struct flock on this system 解决办法
 date: 2015-07-22
-categories: 
+categories:
   - centos
   - php
   - linux
@@ -14,7 +14,7 @@ categories:
 
 ## 报错信息
 
->checking for known struct flock definition... configure: error: Don't know how to define struct flock on this system, set --enable-opcache=no
+> checking for known struct flock definition... configure: error: Don't know how to define struct flock on this system, set --enable-opcache=no
 
 ## 平台介绍
 

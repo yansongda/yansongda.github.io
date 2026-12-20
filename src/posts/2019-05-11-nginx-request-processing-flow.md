@@ -2,7 +2,7 @@
 title: Nginx 请求处理流程
 description: Nginx 请求处理流程
 date: 2019-05-11
-categories: 
+categories:
   - nginx
   - wiki
 ---
@@ -53,7 +53,6 @@ URI与location匹配前，修改URI的阶段，用于重定向，也就是该阶
 
 处理完请求后的日志记录阶段，该阶段记录访问日志。
 
-
 以上 11 个阶段中，HTTP无法介入的阶段有 4 个：
 
 - 3、NGX_HTTP_FIND_CONFIG_PHASE
@@ -65,7 +64,6 @@ URI与location匹配前，修改URI的阶段，用于重定向，也就是该阶
 - 9、NGX_HTTP_TRY_FILES_PHASE
 
 剩余的7个阶段，HTTP模块均能介入，每个阶段可介入模块的个数也是没有限制的，多个HTTP模块可同时介入同一阶段并作用于同一请求。
-
 
 ## Nginx lua 处理阶段
 
@@ -101,8 +99,7 @@ IP准入、接口权限等情况集中处理(例如配合iptable完成简单防�
 
 会话完成后本地异步完成日志记录(日志可以记录在本地，还可以同步到其他机器)（该阶段总是运行在请求结束的时候，用于请求的后续操作，如在共享内存中进行统计数据,如果要高精确的数据统计，应该使用body_filter_by_lua，该阶段不能运行Output API、Control API、Subrequest API、Cosocket API）
 
-
-##  lua 与 Nginx 运行阶段对应
+## lua 与 Nginx 运行阶段对应
 
 ### 1、init_by_lua
 
@@ -143,7 +140,6 @@ echo 指令则来自 ngx_echo 模块，运行在 content 阶段；
 ### 8、log_by_lua
 
 运行在Log Phase 阶段；
-
 
 ---
 

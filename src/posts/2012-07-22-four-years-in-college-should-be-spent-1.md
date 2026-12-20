@@ -2,7 +2,7 @@
 title: 大学四年应该这样度过（一）
 description: 大学四年应该这样度过（一）
 date: 2012-07-22
-categories: 
+categories:
   - college
   - reading
 ---

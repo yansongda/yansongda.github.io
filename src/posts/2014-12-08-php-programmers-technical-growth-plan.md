@@ -2,7 +2,7 @@
 title: PHP 程序员的技术成长规划
 description: PHP 程序员的技术成长规划
 date: 2014-12-08
-categories: 
+categories:
   - php
   - reading
 ---
@@ -21,27 +21,27 @@ categories:
 
 1. Linux
 
-  基本命令、操作、启动、基本服务配置（包括rpm安装文件，各种服务配置等）；会写简单的 shell 脚本和 awk/sed 脚本命令等。
+基本命令、操作、启动、基本服务配置（包括rpm安装文件，各种服务配置等）；会写简单的 shell 脚本和 awk/sed 脚本命令等。
 
 2. Nginx
 
-  做到能够安装配置 nginx+php，知道基本的 nginx 核心配置选项，知道 server/fastcgi_pass/access_log 等基础配置，目标是能够让 nginx+php_fpm 顺利工作。
+做到能够安装配置 nginx+php，知道基本的 nginx 核心配置选项，知道 server/fastcgi_pass/access_log 等基础配置，目标是能够让 nginx+php_fpm 顺利工作。
 
 3. MySQL
 
-  会自己搭建 mysql，知道基本的 mysql 配置选项；知道 innodb 和 myisam 的区别，知道针对 InnoDB 和 MyISAM 两个引擎的不同配置选 项；知道基本的两个引擎的差异和选择上面的区别；能够纯手工编译搭建一个 MySQL 数据库并且配置好编码等正常稳定运行；核心主旨是能够搭建一个可运行的 MySQL 数据库。
+会自己搭建 mysql，知道基本的 mysql 配置选项；知道 innodb 和 myisam 的区别，知道针对 InnoDB 和 MyISAM 两个引擎的不同配置选 项；知道基本的两个引擎的差异和选择上面的区别；能够纯手工编译搭建一个 MySQL 数据库并且配置好编码等正常稳定运行；核心主旨是能够搭建一个可运行的 MySQL 数据库。
 
 4.PHP
 
-  基本语法数组、字符串、数据库、XML、Socket、GD/ImageMgk 图片处理等等；熟悉各种跟 MySQL 操作链接的 api（mysql /mysqli/PDO)，知道各种编码问题的解决；知道常规熟练使用的PHP框架（ThinkPHP、Zendframework、Yii、Yaf 等）；了解基本 MVC 的运行机制和为什么这么做，稍微知道不同的 PHP 框架之间的区别；能够快速学习一个 MVC 框架。能够知道开发工程中的文件目录组织， 有基本的良好的代码结构和风格，能够完成小系统的开发和中型系统中某个模块的开发工作。
+基本语法数组、字符串、数据库、XML、Socket、GD/ImageMgk 图片处理等等；熟悉各种跟 MySQL 操作链接的 api（mysql /mysqli/PDO)，知道各种编码问题的解决；知道常规熟练使用的PHP框架（ThinkPHP、Zendframework、Yii、Yaf 等）；了解基本 MVC 的运行机制和为什么这么做，稍微知道不同的 PHP 框架之间的区别；能够快速学习一个 MVC 框架。能够知道开发工程中的文件目录组织， 有基本的良好的代码结构和风格，能够完成小系统的开发和中型系统中某个模块的开发工作。
 
 5. 前端
 
-  如果条件时间允许，可以适当学习下 HTML/CSS/JS 等相关知识，知道什么 web 标准，div+css 的 web/wap 页面模式，知道 HTML5 和 HTML4 的区别；了解一些基本的前端只是和 JS 框架（jQuery之类的）；了解一些基本的 JavaScript 编程知识；（本项不是必须项，如果有时 间，稍微了解一下是可以的，不过不建议作为重点，除非个人有强烈兴趣）
+如果条件时间允许，可以适当学习下 HTML/CSS/JS 等相关知识，知道什么 web 标准，div+css 的 web/wap 页面模式，知道 HTML5 和 HTML4 的区别；了解一些基本的前端只是和 JS 框架（jQuery之类的）；了解一些基本的 JavaScript 编程知识；（本项不是必须项，如果有时 间，稍微了解一下是可以的，不过不建议作为重点，除非个人有强烈兴趣）
 
 6. 系统设计
 
-  能够完成小型系统的基本设计，包括简单的数据库设计，能够完成基本的：浏览器 -> Nginx+PHP -> 数据库 架构的设计开发工作；能够支撑每天几十万到数百万流量网站的开发维护工作；
+能够完成小型系统的基本设计，包括简单的数据库设计，能够完成基本的：浏览器 -> Nginx+PHP -> 数据库 架构的设计开发工作；能够支撑每天几十万到数百万流量网站的开发维护工作；
 
 ## 第二阶段：提高阶段 （中级PHP程序员）
 
@@ -51,35 +51,35 @@ categories:
 
 1. Linux
 
-  在第一阶段的基础上面，能够流畅的使用 Shell 脚本来完成很多自动化的工作；awk/sed/perl 也操作的不错，能够完成很多文本处理和数据统计等 工作；基本能够安装大部分非特殊的Linux程序（包括各种库、包、第三方依赖等等，比如 MongoDB/Redis/Sphinx/Luncene /SVN 之类的）；了解基本的 Linux 服务，知道如何查看 Linux 的性能指标数据，知道基本的 Linux 下面的问题跟踪等。
+在第一阶段的基础上面，能够流畅的使用 Shell 脚本来完成很多自动化的工作；awk/sed/perl 也操作的不错，能够完成很多文本处理和数据统计等 工作；基本能够安装大部分非特殊的Linux程序（包括各种库、包、第三方依赖等等，比如 MongoDB/Redis/Sphinx/Luncene /SVN 之类的）；了解基本的 Linux 服务，知道如何查看 Linux 的性能指标数据，知道基本的 Linux 下面的问题跟踪等。
 
 2. Nginx
 
-  在第一阶段的基础上面，了解复杂一些的 Nginx 配置；包括 多核配置、events、proxy_pass，sendfile/tcp_* 配置，知道超时 等相关配置和性能影响；知道 nginx 除了 web server，还能够承担代理服务器、反向静态服务器等配置；知道基本的 nginx 配置调优；知道如何 配置权限、编译一个 nginx 扩展到 nginx；知道基本的 nginx 运行原理（master/worker机制，epoll），知道为什么 nginx 性能比 apache 性能好等知识；
+在第一阶段的基础上面，了解复杂一些的 Nginx 配置；包括 多核配置、events、proxy_pass，sendfile/tcp_* 配置，知道超时 等相关配置和性能影响；知道 nginx 除了 web server，还能够承担代理服务器、反向静态服务器等配置；知道基本的 nginx 配置调优；知道如何 配置权限、编译一个 nginx 扩展到 nginx；知道基本的 nginx 运行原理（master/worker机制，epoll），知道为什么 nginx 性能比 apache 性能好等知识；
 
 3. MySQL/MongoDB
 
-  在第一阶段的基础上面，在MySQL开发方面，掌握很多小技巧，包括常规 SQL 优化（group by/order by/rand 优化等）；除了能够搭建 MySQL，还能够冷热备份 MySQL 数据，还知道影响 innodb/myisam 性能的配置选项（比如 key_buffer/query_cache /sort_buffer/innodb_buffer_pool_size/innodb_flush_log_at_trx_commit 等），也知 道这些选项配置成为多少值合适；另外也了解一些特殊的配置选项，比如  知道如何搭建 mysql 主从同步的环境，知道各个 binlog_format 的区别；知道 MySQL 的性能追查，包括 slow_log/explain 等，还能够知道基本的索引建立处理等知识；原理方面了解基本的 MySQL 的架构 （Server+存储引擎），知道基本的 InnoDB/MyISAM 索引存储结构和不同（聚簇索引，B树）；知道基本的 InnoDB 事务处理机制；了解大部分 MySQL 异常情况的处理方案（或者知道哪儿找到处理方案）。条件允许的情况，建议了解一下 NoSQL 的代表 MongoDB 数据库，顺便对比跟 MySQL的差别，同事能够在合适的应用场景安全谨慎的使用 MongoDB，知道基本的 PHP 与 MongoDB 的结合开发。
+在第一阶段的基础上面，在MySQL开发方面，掌握很多小技巧，包括常规 SQL 优化（group by/order by/rand 优化等）；除了能够搭建 MySQL，还能够冷热备份 MySQL 数据，还知道影响 innodb/myisam 性能的配置选项（比如 key_buffer/query_cache /sort_buffer/innodb_buffer_pool_size/innodb_flush_log_at_trx_commit 等），也知 道这些选项配置成为多少值合适；另外也了解一些特殊的配置选项，比如 知道如何搭建 mysql 主从同步的环境，知道各个 binlog_format 的区别；知道 MySQL 的性能追查，包括 slow_log/explain 等，还能够知道基本的索引建立处理等知识；原理方面了解基本的 MySQL 的架构 （Server+存储引擎），知道基本的 InnoDB/MyISAM 索引存储结构和不同（聚簇索引，B树）；知道基本的 InnoDB 事务处理机制；了解大部分 MySQL 异常情况的处理方案（或者知道哪儿找到处理方案）。条件允许的情况，建议了解一下 NoSQL 的代表 MongoDB 数据库，顺便对比跟 MySQL的差别，同事能够在合适的应用场景安全谨慎的使用 MongoDB，知道基本的 PHP 与 MongoDB 的结合开发。
 
 4. Redis/Memcached
 
-  在大部分中型系统里面一定会涉及到缓存处理，所以一定要了解基本的缓存；知道 Memcached 和 Redis 的异同和应用场景，能够独立安装 Redis/Memcached，了解Memcahed的一些基本特性和限制，比如最大的value值，知道PHP跟他们的使用结合；Redis 了解 基本工作原理和使用，了解常规的数据类型，知道什么场景应用什么类型，了解Redis的事务等等。原理部分，能够大概了解 Memcached 的内存结构 （slab机制），redis就了解常用数据类型底层实现存储结构（SDS/链表/SkipList/HashTable）等等，顺便了解一下Redis 的事务、RDB、AOF等机制更好
+在大部分中型系统里面一定会涉及到缓存处理，所以一定要了解基本的缓存；知道 Memcached 和 Redis 的异同和应用场景，能够独立安装 Redis/Memcached，了解Memcahed的一些基本特性和限制，比如最大的value值，知道PHP跟他们的使用结合；Redis 了解 基本工作原理和使用，了解常规的数据类型，知道什么场景应用什么类型，了解Redis的事务等等。原理部分，能够大概了解 Memcached 的内存结构 （slab机制），redis就了解常用数据类型底层实现存储结构（SDS/链表/SkipList/HashTable）等等，顺便了解一下Redis 的事务、RDB、AOF等机制更好
 
 5. PHP
 
-  除了第一阶段的能力，安装配置方面能够随意安装PHP和各种第三方扩展的编译安装配置；了解 php-fpm 的大部分配置选项和含义（如 max_requests/max_children/request_terminate_timeout 之类的影响性能的配置），知道 mod_php /fastcgi的区别；在 PHP 方面已经能够熟练各种基础技术，还包括各种深入些的 PHP，包括对 PHP 面向对象的深入理解/SPL/语法层面的特殊特 性比如反射之类的；在框架方面已经阅读过最少一个以上常规PHP MVC框架的代码了，知道基本PHP框架内部实现机制和设计思想；在 PHP 开发中已经能 够熟练使用常规的设计模式来应用开发（抽象工厂/单例/观察者/命令链/策略/适配器 等模式）；建议开发自己的 PHP MVC 框架来充分让开发自由化， 让自己深入理解MVC模式，也让自己能够在业务项目开发里快速升级；熟悉 PHP 的各种代码优化方法，熟悉大部分PHP安全方面问题的解决处理；熟悉基本的 PHP 执行的机制原理（Zend引擎/扩展基本工作机制）；
+除了第一阶段的能力，安装配置方面能够随意安装PHP和各种第三方扩展的编译安装配置；了解 php-fpm 的大部分配置选项和含义（如 max_requests/max_children/request_terminate_timeout 之类的影响性能的配置），知道 mod_php /fastcgi的区别；在 PHP 方面已经能够熟练各种基础技术，还包括各种深入些的 PHP，包括对 PHP 面向对象的深入理解/SPL/语法层面的特殊特 性比如反射之类的；在框架方面已经阅读过最少一个以上常规PHP MVC框架的代码了，知道基本PHP框架内部实现机制和设计思想；在 PHP 开发中已经能 够熟练使用常规的设计模式来应用开发（抽象工厂/单例/观察者/命令链/策略/适配器 等模式）；建议开发自己的 PHP MVC 框架来充分让开发自由化， 让自己深入理解MVC模式，也让自己能够在业务项目开发里快速升级；熟悉 PHP 的各种代码优化方法，熟悉大部分PHP安全方面问题的解决处理；熟悉基本的 PHP 执行的机制原理（Zend引擎/扩展基本工作机制）；
 
 6. C/C++
 
-  开始涉猎一定的 C/C++ 语言，能够写基本的 C/C++ 代码，对基本的 C/C++ 语法熟悉（指针、数组操作、字符串、常规标准API）和数据结构（链表、 树、哈希、队列）有一定的熟悉下；对Linux下面的C语言开发有基本的了解概念，会简单的 makefile 文件编写，能够使用简单的 GCC/GDB 的程 序编译简单调试工作；对基本的网络编程有大概了解。（本项是为了向更高层次打下基础）
+开始涉猎一定的 C/C++ 语言，能够写基本的 C/C++ 代码，对基本的 C/C++ 语法熟悉（指针、数组操作、字符串、常规标准API）和数据结构（链表、 树、哈希、队列）有一定的熟悉下；对Linux下面的C语言开发有基本的了解概念，会简单的 makefile 文件编写，能够使用简单的 GCC/GDB 的程 序编译简单调试工作；对基本的网络编程有大概了解。（本项是为了向更高层次打下基础）
 
 7. 前端
 
-  在第一阶段的基础上面，熟悉基本的HTTP协议（协议代码200/300/400/500，基本的HTTP交互头）；条件允许，可以在深入写出稍微优雅的 HTML+CSS+JavaScript，或者能够大致简单使用某些前端框架（jQuery/YUI/ExtJS/RequireJS /BootStrap之类）；如果条件允许，可以深入学习 JavaScript 编程，比如闭包机制、DOM处理；再深入些可以读读 jQuery 源码做深入 学习。（本项不做重点学习，除非对前端有兴趣）
+在第一阶段的基础上面，熟悉基本的HTTP协议（协议代码200/300/400/500，基本的HTTP交互头）；条件允许，可以在深入写出稍微优雅的 HTML+CSS+JavaScript，或者能够大致简单使用某些前端框架（jQuery/YUI/ExtJS/RequireJS /BootStrap之类）；如果条件允许，可以深入学习 JavaScript 编程，比如闭包机制、DOM处理；再深入些可以读读 jQuery 源码做深入 学习。（本项不做重点学习，除非对前端有兴趣）
 
 8. 系统设计
 
-  能够设计大部分中型系统的网站架构、数据库、基本PHP框架选型；性能测试排查处理等；能够完成类似：浏览器 -> CDN(Squid) -> Nginx+PHP -> 缓存 -> 数据库 结构网站的基本设计开发维护；能够支撑 每天数百万到千万流量基本网站的开发维护工作；
+能够设计大部分中型系统的网站架构、数据库、基本PHP框架选型；性能测试排查处理等；能够完成类似：浏览器 -> CDN(Squid) -> Nginx+PHP -> 缓存 -> 数据库 结构网站的基本设计开发维护；能够支撑 每天数百万到千万流量基本网站的开发维护工作；
 
 ## 第三阶段：高级阶段 （高级PHP程序员）
 
@@ -139,6 +139,6 @@ ps：高大上，这块不展开讨论 ^_^
 
 ps：高大上，这块不展开讨论 ^_^
 
- 
 ---
+
 摘自：[CSDN博客](http://blog.csdn.net/heiyeshuwu/article/details/40098043)

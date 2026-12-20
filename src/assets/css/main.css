@@ -63,7 +63,7 @@ h3:hover .heading-anchor::before {
 }
 
 html.dark #darkToggle:hover .horizon {
-  /* biome-ignore lint/complexity/noImportantStyles: 暗色模式需强制覆盖基础样式 */
+  /* 暗色模式需强制覆盖基础样式，故使用 !important */
   border-color: #718096 !important;
 }
 

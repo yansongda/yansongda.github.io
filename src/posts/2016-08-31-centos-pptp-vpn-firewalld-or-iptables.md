@@ -34,6 +34,7 @@ Linux server 3.10.0-327.28.3.el7.x86_64 #1 SMP Thu Aug 18 19:05:49 UTC 2016 x86_
 这一步主要是修改为 Google 的 DNS 方便翻过去
 
 ### 1、编辑 options.pptpd 文件
+
 `vim /etc/ppp/options.pptpd`
 
 ### 2、找到 ms-dns

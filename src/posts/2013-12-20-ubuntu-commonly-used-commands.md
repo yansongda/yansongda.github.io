@@ -78,7 +78,6 @@ categories:
 
 `apt-get -qq –print-uris install ssh | cut -d”’ -f2`
 
-
 ## 系统
 
 查看内核
@@ -113,7 +112,6 @@ categories:
 
 `lshw`
 
-
 ## 硬盘
 
 查看硬盘的分区
@@ -144,13 +142,11 @@ categories:
 
 `sync fuser -km /media/usbdisk`
 
-
 ## 内存
 
 查看当前的内存使用情况
 
 `free -m`
-
 
 ## 进程
 
@@ -197,7 +193,6 @@ ADSL手工拨号
 
 `sudo plog`
 
-
 ## 网络
 
 根据IP查网卡地址
@@ -242,7 +237,6 @@ ADSL手工拨号
 
 `netstat -na|grep SYN|awk '{print $5}'|awk -F: '{print $1}'|sort|uniq -c|sort -r -n`
 
-
 ## 服务
 
 添加一个服务
@@ -265,7 +259,6 @@ ADSL手工拨号
 
 `/etc/init.d/服务名 start`
 
-
 ## 设置
 
 配置默认Java使用哪个
@@ -284,7 +277,6 @@ ADSL手工拨号
 
 `sudo vim /etc/motd`
 
-
 ## 中文
 
 转换文件名由GBK为UTF8
@@ -299,11 +291,9 @@ ADSL手工拨号
 
 `iconv -f gbk -t utf8 $i > newfile`
 
-
 控制台下显示中文
 
 `sudo apt-get install zhcon 使用时，输入zhcon即可`
-
 
 ## 文件
 
@@ -368,7 +358,6 @@ ADSL手工拨号
 
 `ls -l |grep 2006-01-01 |awk `{print $8}``
 
-
 ## 压缩与解压缩
 
 解压缩 xxx.tar.gz
@@ -403,7 +392,6 @@ sudo ln -f /usr/bin/zip /usr/bin/unzip
 unzip x aaaa.zip
 ```
 
-
 ## 日期和时间
 
 设置日期
@@ -427,7 +415,6 @@ unzip x aaaa.zip
 `sudo ntpdate time.nist.gov`
 
 `sudo ntpdate time.windows.com`
-
 
 ## 数据库
 

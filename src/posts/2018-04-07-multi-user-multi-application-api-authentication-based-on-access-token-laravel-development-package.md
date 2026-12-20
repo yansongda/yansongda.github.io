@@ -7,7 +7,6 @@ categories:
   - laravel
 ---
 
-
 当看到 Laravel-API 时，您可能在想：「不是有官方的 Passport 吗，干嘛又重复造轮子？」是的，对于中大型，且需要有 `OAuth` 授权的应用来说， Passport 的确是一个很好的选择。
 
 **但是，对于我们经常开发的中小型应用呢？我们大部分时候可能只是需要提供一个对外服务的 API 接口而已，像是类似于微信开发、支付宝开发那样，给一组 APPID/appsecret 就开始提供纯粹的 API 服务，所以像 Passport 这样的重量级选手，可能就不是更好的选择了。**
@@ -52,23 +51,21 @@ $ composer require yansongda/laravel-api
 Yansongda\LaravelApi\ApiServiceProvider::class,
 ```
 
-
 ## 使用方法
 
 1. 更改认证驱动
 
-    在 config/auth.php 中，更改 `guards.api.driver` 为 **api**
+   在 config/auth.php 中，更改 `guards.api.driver` 为 **api**
 
 2. 在 UserModel 中添加 trait
-    
-    在 `config(auth.provider.xx.model)` 的类中，添加 `use Yansongda\LaravelApi\Models\Traits\HasApiApps`
+
+   在 `config(auth.provider.xx.model)` 的类中，添加 `use Yansongda\LaravelApi\Models\Traits\HasApiApps`
 
 3. 运行数据迁移
 
-    `php artian migrate`
+   `php artian migrate`
 
 4. 开始使用吧
-
 
 ### 添加 App 与 accessToken
 
@@ -94,13 +91,12 @@ curl --data "app_id=f748864cb16db706be1e408cb49771a3&app_secret=ce57ec31a9f4f37d
 有两种方式可以使用
 
 - url 带上 `access_token` 参数进行认证.
-    
-    例如： `https://api.dev/?access_token=3857d7d56f4ffe1ab57b8a8f292b85fa`
+
+  例如： `https://api.dev/?access_token=3857d7d56f4ffe1ab57b8a8f292b85fa`
 
 - header 上进行认证
 
-    例如：`Authorization: Bearer 3857d7d56f4ffe1ab57b8a8f292b85fa`
-
+  例如：`Authorization: Bearer 3857d7d56f4ffe1ab57b8a8f292b85fa`
 
 ### 服务端认证
 
@@ -117,7 +113,6 @@ Route::middleware('auth:api')->get('app', function(Request $request) {
     dd($request->app); // 获取 app_id
 });
 ```
-
 
 ## 其它
 
@@ -168,29 +163,28 @@ Api::$routePrefix = 'api';
 ## 异常
 
 - AccessTokenNotProvidedException
-    
-    当客户端没有提供 access_token 时，抛出 `AccessTokenNotProvidedException` 异常，如果不进行任何额外的操作，默认将返回 `{"code":1,"message":"AccessToken Is Not Provided"}`
+
+  当客户端没有提供 access_token 时，抛出 `AccessTokenNotProvidedException` 异常，如果不进行任何额外的操作，默认将返回 `{"code":1,"message":"AccessToken Is Not Provided"}`
 
 - InvalidAccessTokenException
-    
-    当客户端提供了无效的 access_token 时，抛出 `InvalidAccessTokenException` 异常，如果不进行任何额外的操作，默认将返回 `{"code":2,"message":"AccessToken Is Invalid"}`
+
+  当客户端提供了无效的 access_token 时，抛出 `InvalidAccessTokenException` 异常，如果不进行任何额外的操作，默认将返回 `{"code":2,"message":"AccessToken Is Invalid"}`
 
 - AccessTokenExpiredException
 
-    当客户端提供的 access_token 已过期时，抛出 `AccessTokenExpiredException` 异常，如果不进行任何额外的操作，默认将返回 `{"code":3,"message":"AccessToken Is Expired"}`
+  当客户端提供的 access_token 已过期时，抛出 `AccessTokenExpiredException` 异常，如果不进行任何额外的操作，默认将返回 `{"code":3,"message":"AccessToken Is Expired"}`
 
 - GenerateAccessTokenException
 
-    当服务端生成 access_token 失败时，抛出 `GenerateAccessTokenException` 异常，如果不进行任何额外的操作，默认将返回 `{"code":4,"message":"xxxx"}`
+  当服务端生成 access_token 失败时，抛出 `GenerateAccessTokenException` 异常，如果不进行任何额外的操作，默认将返回 `{"code":4,"message":"xxxx"}`
 
 - InvalidAppException
 
-    当客户端提供了错误的 app_id 或 app_secret 时，抛出 `InvalidAppException` 异常，如果不进行任何额外的操作，默认将返回 `{"code":5,"message":"Invalid App Info"}`
+  当客户端提供了错误的 app_id 或 app_secret 时，抛出 `InvalidAppException` 异常，如果不进行任何额外的操作，默认将返回 `{"code":5,"message":"Invalid App Info"}`
 
 - CreateAppException
 
-    当服务端生成 app 失败时，抛出 `CreateAppException` 异常，如果不进行任何额外的操作，默认将返回 `{"code":6,"message":"xxxx"}`
-
+  当服务端生成 app 失败时，抛出 `CreateAppException` 异常，如果不进行任何额外的操作，默认将返回 `{"code":6,"message":"xxxx"}`
 
 _以上异常如果不想使用默认的信息，均可自行捕获更改相关信息_
 

@@ -33,7 +33,7 @@ categories:
 ; 使用以下语法来设定指令:
 ; directive = value
 ; 指令 = 值
-; 指令名称是 *大小写敏感* – foo=bar 和 FOO=bar 是不同的.
+; 指令名称是 _大小写敏感_ – foo=bar 和 FOO=bar 是不同的.
 ;
 ; 值可以是字符串,数值,PHP常量 (例如 E_ALL 和 M_PI),
 ; INI 常量 (On, Off, True, False, Yes, No 和 None) 或者一个表达式
@@ -57,7 +57,7 @@ categories:
 ;
 ; 如果你在值中使用了常量, 并且这个常量属于一个动态加载的扩展模块
 ; (不论是PHP扩展还是Zend扩展),
-; 那你只能在加载这些扩展 *之后* 使用这些常量.
+; 那你只能在加载这些扩展 _之后_ 使用这些常量.
 ;
 ;
 ;;;;;;;;;;;;;;;;;;;
@@ -436,7 +436,7 @@ enable_dl = On
 ; 你也许需要设置一个环境变量名让PHP来查找让其可以获取后继续执行. 设置此变量可能引起安全问题, 在设置之前请先了解可能引起的后果.
 ; cgi.redirect_status_env = ;
 
-; cgi.fix_pathinfo 为CGI提供 *真实* PATH_INFO/PATH_TRANSLATED 支持.
+; cgi.fix_pathinfo 为CGI提供 _真实_ PATH_INFO/PATH_TRANSLATED 支持.
 ; PHP的预处理行为是设置 PATH_TRANSLATED 到 SCRIPT_FILENAME, 并且不去猜测 PATH_INFO 是什么.
 ; 想获取关于 PATH_INFO 更多的信息, 查看 cgi 规范.
 ; 将此值设置为1会引起PHP CGI修正它的路径来符合规范.
@@ -677,8 +677,8 @@ mysql.default_host =
 mysql.default_user =
 
 ; mysql_connect() 的默认password值(在安全模式中不会生效).
-; 注意在此文件中保存密码一般来说是 *糟糕* 的主义.
-; *任何* 使用PHP的用户可以执行 ‘echo get_cfg_var(“mysql.default_password”)
+; 注意在此文件中保存密码一般来说是 _糟糕_ 的主义.
+; _任何_ 使用PHP的用户可以执行 ‘echo get_cfg_var(“mysql.default_password”)
 ; 并且获取到此密码! 而且理所当然, 任何有对此文件读权限的用户都可以获取到此密码.
 mysql.default_password =
 
@@ -708,8 +708,8 @@ mysqli.default_host =
 mysqli.default_user =
 
 ; mysqli_connect() 的默认password值(在安全模式中不会生效).
-; 注意在此文件中保存密码一般来说是 *糟糕* 的主义.
-; *任何* 使用PHP的用户可以执行 ‘echo get_cfg_var(“mysqli.default_password”)
+; 注意在此文件中保存密码一般来说是 _糟糕_ 的主义.
+; _任何_ 使用PHP的用户可以执行 ‘echo get_cfg_var(“mysqli.default_password”)
 ; 并且获取到此密码! 而且理所当然, 任何有对此文件读权限的用户都可以获取到此密码.
 mysqli.default_pw =
 
@@ -919,7 +919,7 @@ session.gc_divisor ? ? = 100
 session.gc_maxlifetime = 1440
 
 ; 注意: 如果你使用子目录选项来保存session文件
-; ? ? ? (查看在上面的session.save_path), 那么垃圾回收就 *不会* 自动发生.
+; ? ? ? (查看在上面的session.save_path), 那么垃圾回收就 _不会_ 自动发生.
 ; ? ? ? 你需要通过一个shell脚本,cron或者其他方法来自行处理垃圾回收.
 ; ? ? ? 例如, 下面的脚本相当于将session.gc_maxlifetime设置为 1440 (1440 秒 = 24 分钟):
 ; ? ? ? ? ?cd /path/to/sessions; find -cmin +24 | xargs rm

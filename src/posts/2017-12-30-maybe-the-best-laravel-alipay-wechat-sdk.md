@@ -47,11 +47,12 @@ $ php artisan vendor:publish --provider="Yansongda\\LaravelPay\\PayServiceProvid
 
 **lumen 用户请手动复制**
 
-随后，请在 `config` 文件夹中完善配置信息。 
+随后，请在 `config` 文件夹中完善配置信息。
 
 ## 使用方法
 
 ### 支付宝
+
 ```php
 use Pay;
 
@@ -68,6 +69,7 @@ return Pay::alipay()->web($order);
 ```
 
 ### 微信
+
 ```php
 use Pay;
 

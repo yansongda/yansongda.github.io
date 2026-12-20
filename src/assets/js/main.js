@@ -33,13 +33,14 @@ document.addEventListener("DOMContentLoaded", () => {
   mobileMenuFunctionality();
 });
 
-window.stickyHeaderFuncionality = () => {
+const stickyHeaderFuncionality = () => {
   window.addEventListener("scroll", () => {
     evaluateHeaderPosition();
   });
 };
+window.stickyHeaderFuncionality = stickyHeaderFuncionality;
 
-window.evaluateHeaderPosition = () => {
+const evaluateHeaderPosition = () => {
   if (window.scrollY > 16) {
     headerElement.firstElementChild.classList.add(...stickyClassesContainer);
     headerElement.firstElementChild.classList.remove(
@@ -58,6 +59,7 @@ window.evaluateHeaderPosition = () => {
     document.getElementById("menu").classList.add("top-[75px]");
   }
 };
+window.evaluateHeaderPosition = evaluateHeaderPosition;
 
 document.getElementById("darkToggle").addEventListener("click", () => {
   document.documentElement.classList.add("duration-300");
@@ -117,7 +119,7 @@ function showMoon(animate) {
   }, timeout);
 }
 
-window.applyMenuItemClasses = () => {
+const applyMenuItemClasses = () => {
   const menuItems = document.querySelectorAll("#menu a");
   for (let i = 0; i < menuItems.length; i++) {
     if (menuItems[i].pathname === window.location.pathname) {
@@ -126,6 +128,7 @@ window.applyMenuItemClasses = () => {
   }
   //:class="{ 'text-neutral-900 dark:text-white': window.location.pathname == '{menu.url}', 'text-neutral-700 dark:text-neutral-400': window.location.pathname != '{menu.url}' }"
 };
+window.applyMenuItemClasses = applyMenuItemClasses;
 
 function mobileMenuFunctionality() {
   document.getElementById("openMenu").addEventListener("click", () => {
@@ -137,7 +140,7 @@ function mobileMenuFunctionality() {
   });
 }
 
-window.openMobileMenu = () => {
+const openMobileMenu = () => {
   document.getElementById("openMenu").classList.add("hidden");
   document.getElementById("closeMenu").classList.remove("hidden");
   document.getElementById("menu").classList.remove("hidden");
@@ -150,10 +153,12 @@ window.openMobileMenu = () => {
       .classList.remove("opacity-0");
   }, 1);
 };
+window.openMobileMenu = openMobileMenu;
 
-window.closeMobileMenu = () => {
+const closeMobileMenu = () => {
   document.getElementById("closeMenu").classList.add("hidden");
   document.getElementById("openMenu").classList.remove("hidden");
   document.getElementById("menu").classList.add("hidden");
   document.getElementById("mobileMenuBackground").classList.add("hidden");
 };
+window.closeMobileMenu = closeMobileMenu;

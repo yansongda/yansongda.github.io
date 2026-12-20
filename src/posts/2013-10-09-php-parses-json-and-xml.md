@@ -38,4 +38,3 @@ foreach ($xml->users as $user)
     echo $user->email;
 }
 ```
-

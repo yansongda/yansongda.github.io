@@ -17,7 +17,7 @@ const fullTitle = `${title} | yansongda`;
 <!doctype html>
 <html lang="zh-Hans">
   <head>
-    <meta charset="utf-8">
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
@@ -42,13 +42,13 @@ const fullTitle = `${title} | yansongda`;
 
     <!-- Used to add dark mode right away, adding here prevents any flicker -->
     <script is:inline>
-      if (typeof Storage !== 'undefined' && window.matchMedia) {
-        var theme = localStorage.getItem('theme')
+      if (typeof Storage !== "undefined" && window.matchMedia) {
+        var theme = localStorage.getItem("theme");
 
         if (theme) {
-          document.documentElement.classList.add(theme)
-        } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-          document.documentElement.classList.add('dark')
+          document.documentElement.classList.add(theme);
+        } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          document.documentElement.classList.add("dark");
         }
       }
     </script>

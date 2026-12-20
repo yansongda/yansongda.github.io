@@ -32,7 +32,10 @@ const contacts = [
 ];
 ---
 
-<Layout title="关于我" description="全网最会写支付的 PHP 程序员之一（自封的），最近正蹲在 Rust 的坑里越陷越深 🦀">
+<Layout
+  title="关于我"
+  description="全网最会写支付的 PHP 程序员之一（自封的），最近正蹲在 Rust 的坑里越陷越深 🦀"
+>
   <section class="relative z-20 max-w-2xl mx-auto my-12 px-7 lg:px-0">
     <PageHeading
       title="关于我"
@@ -44,7 +47,7 @@ const contacts = [
       <Image
         src={avatar}
         alt="闫嵩达"
-        width=120
+        width="120"
         class="flex-none w-24 h-24 rounded-full"
       />
       <div class="text-center sm:text-left">
@@ -55,38 +58,30 @@ const contacts = [
       </div>
     </div>
 
-    <div
-      class="mt-6 space-y-4 text-sm leading-7 text-gray-600 dark:text-neutral-400 sm:text-base sm:leading-8"
-    >
+    <div class="mt-6 space-y-4 text-sm leading-7 text-gray-600 dark:text-neutral-400 sm:text-base sm:leading-8">
       <p>
-        一个自称「全淦工程师」的武汉土著，什么都会亿点点，什么都想折腾一遍。写了十年 PHP，顺手把支付库写成了 GitHub
-        上最靓的仔（自封 +2）；这两年又一猛子扎进
+        一个自称「全淦工程师」的武汉土著，什么都会亿点点，什么都想折腾一遍。写了十年
+        PHP，顺手把支付库写成了 GitHub 上最靓的仔（自封 +2）；这两年又一猛子扎进
         Rust，从「这啥呀」到「真香」，目前处于深水区，请勿打扰 🦀。
       </p>
       <p>
-        2015 年从物联网数据采集入行，搞过 Modbus TCP、搭过自建 MongoDB 集群、写过微信小程序，也把 Docker 玩出了花。信奉「代码不优雅，人生不完整」，喜欢把复杂的东西做简单。
+        2015 年从物联网数据采集入行，搞过 Modbus TCP、搭过自建 MongoDB
+        集群、写过微信小程序，也把 Docker
+        玩出了花。信奉「代码不优雅，人生不完整」，喜欢把复杂的东西做简单。
       </p>
-      <p>
-        如果你看到我在线，大概率不是在写代码，就是在去写代码的路上 ☕。
-      </p>
+      <p>如果你看到我在线，大概率不是在写代码，就是在去写代码的路上 ☕。</p>
     </div>
 
     <!-- 标签 -->
-    <h2
-      class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200"
-    >
+    <h2 class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200">
       标签
     </h2>
-    <p
-      class="text-sm leading-6 text-gray-600 dark:text-neutral-400 sm:leading-7 lg:leading-8 sm:text-base lg:text-lg"
-    >
+    <p class="text-sm leading-6 text-gray-600 dark:text-neutral-400 sm:leading-7 lg:leading-8 sm:text-base lg:text-lg">
       后端 cutter 🧑🏻‍💻, 前端 amateur 🤷🏻‍♂️, 持续挖技术坑中 🤦🏻‍♂️
     </p>
 
     <!-- 技术栈 -->
-    <h2
-      class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200"
-    >
+    <h2 class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200">
       技术栈
     </h2>
     <div class="mt-5">
@@ -94,122 +89,91 @@ const contacts = [
     </div>
 
     <!-- 经历 -->
-    <h2
-      class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200"
-    >
+    <h2 class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200">
       经历
     </h2>
     <div class="px-5 py-10">
-      {
-        experiences.map((experience) => {
-          return (
-            <div
-              class="pb-10 border-l border-gray-200 last:border-l-0 dark:border-neutral-700"
-            >
-              <AboutExperience
-                dates={experience.dates}
-                role={experience.role}
-                company={experience.company}
-                description={experience.description}
-              />
-            </div>
-          )
-        })
-      }
+      {experiences.map((experience) => {
+        return (
+          <div class="pb-10 border-l border-gray-200 last:border-l-0 dark:border-neutral-700">
+            <AboutExperience
+              dates={experience.dates}
+              role={experience.role}
+              company={experience.company}
+              description={experience.description}
+            />
+          </div>
+        );
+      })}
     </div>
 
     <!-- 开源项目 -->
-    <h2
-      class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200"
-    >
+    <h2 class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200">
       开源项目
     </h2>
-    <p
-      class="mb-5 text-sm leading-6 text-gray-600 dark:text-neutral-400 sm:leading-7 lg:leading-8 sm:text-base lg:text-lg"
-    >
+    <p class="mb-5 text-sm leading-6 text-gray-600 dark:text-neutral-400 sm:leading-7 lg:leading-8 sm:text-base lg:text-lg">
       工作之余折腾出来的一些东西，大概都还拿得出手。
     </p>
     <AboutOpenSource />
     <div class="text-center mt-6">
-      <Button text="更多项目前往 GitHub" link="https://github.com/yansongda"/>
+      <Button text="更多项目前往 GitHub" link="https://github.com/yansongda" />
     </div>
 
     <!-- 打赏 -->
-    <h2
-      class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200"
-    >
+    <h2 class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200">
       送一杯瑞幸吧
     </h2>
-    <p
-      class="mb-4 text-sm leading-6 text-gray-600 dark:text-neutral-400 sm:leading-7 lg:leading-8 sm:text-base lg:text-lg"
-    >
+    <p class="mb-4 text-sm leading-6 text-gray-600 dark:text-neutral-400 sm:leading-7 lg:leading-8 sm:text-base lg:text-lg">
       如果我的项目对你有帮助，欢迎请我喝一杯瑞幸 ☕，我会更有动力继续折腾！
     </p>
     <div class="flex items-center justify-center">
-      <div
-        class="p-5 border border-dashed rounded-2xl border-neutral-300 dark:border-neutral-600"
-      >
-        <Image
-          src={pay}
-          alt="打赏"
-          width=500
-        />
+      <div class="p-5 border border-dashed rounded-2xl border-neutral-300 dark:border-neutral-600">
+        <Image src={pay} alt="打赏" width="500" />
       </div>
     </div>
 
     <!-- 联系我 -->
-    <h2
-      class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200"
-    >
+    <h2 class="mt-5 mb-2 text-2xl font-bold lg:mt-10 sm:mt-6 dark:text-neutral-200">
       联系我
     </h2>
-    <p
-      class="mb-5 text-sm leading-6 text-gray-600 dark:text-neutral-400 sm:leading-7 lg:leading-8 sm:text-base lg:text-lg"
-    >
+    <p class="mb-5 text-sm leading-6 text-gray-600 dark:text-neutral-400 sm:leading-7 lg:leading-8 sm:text-base lg:text-lg">
       如果你对我感兴趣，可以通过以下方式找到我，我会及时回复。
     </p>
     <div class="flex flex-col gap-3">
-      {
-        contacts.map((contact) => {
-          return (
-            <a
-              href={contact.url}
-              target={contact.url.startsWith("mailto") ? "_self" : "_blank"}
-              class="flex items-center gap-3 p-4 border border-dashed rounded-2xl border-neutral-300 dark:border-neutral-600 transition-colors duration-300 hover:border-neutral-400 dark:hover:border-neutral-500"
-            >
-              <span
-                class="flex-none flex items-center justify-center w-8 h-8 rounded-full bg-neutral-100 dark:bg-neutral-800"
+      {contacts.map((contact) => {
+        return (
+          <a
+            href={contact.url}
+            target={contact.url.startsWith("mailto") ? "_self" : "_blank"}
+            class="flex items-center gap-3 p-4 border border-dashed rounded-2xl border-neutral-300 dark:border-neutral-600 transition-colors duration-300 hover:border-neutral-400 dark:hover:border-neutral-500"
+          >
+            <span class="flex-none flex items-center justify-center w-8 h-8 rounded-full bg-neutral-100 dark:bg-neutral-800">
+              <svg
+                class="w-4 h-4 text-neutral-700 dark:text-neutral-200"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
               >
-                <svg
-                  class="w-4 h-4 text-neutral-700 dark:text-neutral-200"
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke-width="1.5"
-                  stroke="currentColor"
-                  ><path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d={contact.icon}
-                  ></path></svg
-                >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d={contact.icon}
+                ></path>
+              </svg>
+            </span>
+            <span class="min-w-0">
+              <span class="block text-xs text-neutral-500 dark:text-neutral-400">
+                {contact.label}
               </span>
-              <span class="min-w-0">
-                <span
-                  class="block text-xs text-neutral-500 dark:text-neutral-400"
-                >
-                  {contact.label}
-                </span>
-                <span
-                  class="block truncate text-sm font-semibold text-neutral-900 dark:text-neutral-100"
-                >
-                  {contact.value}
-                </span>
+              <span class="block truncate text-sm font-semibold text-neutral-900 dark:text-neutral-100">
+                {contact.value}
               </span>
-            </a>
-          )
-        })
-      }
+            </span>
+          </a>
+        );
+      })}
     </div>
   </section>
 </Layout>

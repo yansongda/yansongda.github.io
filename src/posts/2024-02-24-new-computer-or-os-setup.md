@@ -2,7 +2,7 @@
 title: 新电脑/系统我的 Setup
 description: 新电脑或系统的准备一系列设置工作，符合我自己的 setup
 date: 2024-02-24
-categories: 
+categories:
   - macos
   - setup
 ---
@@ -13,7 +13,7 @@ categories:
 
 ## 浏览器：Chrome
 
-登录 Google 帐号，以便同步浏览器内容及设置 
+登录 Google 帐号，以便同步浏览器内容及设置
 
 ## 整理程序坞
 
@@ -159,11 +159,11 @@ chmod 600 ~/.ssh/work_rsa
 ## 开发工具
 
 - [PHPStorm](https://www.jetbrains.com/phpstorm/download/#section=mac)
-  - 字体：SourceCodePro, 16, 1.2 
+  - 字体：SourceCodePro, 16, 1.2
 - [RustRover](https://www.jetbrains.com/rust/download/?section=mac)
-  - 字体：SourceCodePro, 16, 1.2 
+  - 字体：SourceCodePro, 16, 1.2
 - [DataGrip](https://www.jetbrains.com/datagrip/download/#section=mac) 同步 github 数据源
-  - 字体：SourceCodePro, 16, 1.2 
+  - 字体：SourceCodePro, 16, 1.2
 - [VSCode](https://code.visualstudio.com/) 登录 Microsoft 帐号同步设置
 - [Docker](https://docs.docker.com/desktop/install/mac-install/)
 - [Wireshark](https://www.wireshark.org/download.html)

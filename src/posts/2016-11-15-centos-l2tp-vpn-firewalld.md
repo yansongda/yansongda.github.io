@@ -26,6 +26,7 @@ yum -y install ppp libreswan xl2tpd
 ## 三、配置 IPSEC 配置文件
 
 ### 1、编辑 ipsec 下的 xl2tpd.conf 文件（如果没有则新建）
+
 `vim /etc/ipsec.d/xl2tpd.conf`
 
 输入以下信息
@@ -59,6 +60,7 @@ conn L2TP-PSK-noNAT
 
 `: PSK "fuckgfw" #（此处是 ipsec 密钥，可自行更改）`
  
+
 ## 四、配置 xl2tp 
 
 ### 1、编辑 xl2tpd.conf 文件
@@ -110,7 +112,6 @@ pppoptfile = /etc/ppp/options.xl2tpd
 length bit = yes
 ```
 
-
 ## 五、配置 ppp 账号文件
 
 ### 1、配置 ppp 中的 options.xl2tpd
@@ -153,6 +154,7 @@ connect-delay 5000
 `yansongda * 123456 *`
 
 以上含义为：
+
 - vpn 账号：yansongda
 - vpn 类型：所有类型（包含 pptp l2tp）
 - vpn 密码：123456

@@ -66,8 +66,7 @@ public function __construct() {
 }
 ```
 
-   更改后，首先判断是否有AUTH参数，然后在将数据表前缀加上。这样可以自动加上数据表了。
-
+更改后，首先判断是否有AUTH参数，然后在将数据表前缀加上。这样可以自动加上数据表了。
 
 ## 问题二：session前缀对AUTH认证产生影响的问题
 
@@ -98,7 +97,6 @@ public function __construct() {
    `session('_AUTH_LIST_'.$uid.$t);`
 
    将 AUTH 类中所有的超全局变量 $_SESSION 更改为 session() 函数处理。
-
 
 ## 问题三：超级管理员权限设定问题
 

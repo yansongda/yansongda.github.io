@@ -2,12 +2,12 @@
 import Button from "@components/button.astro";
 import PageHeading from "@components/page-heading.astro";
 import Po from "@components/posts.astro";
+import { getPosts } from "@api/posts/list";
 import Layout from "@layouts/main.astro";
-import post from "@utils/post";
 import type { GetStaticPaths } from "astro";
 
 export const getStaticPaths = (async ({ paginate }) => {
-  const posts = await post.all();
+  const posts = await getPosts();
 
   return paginate(posts);
 }) satisfies GetStaticPaths;

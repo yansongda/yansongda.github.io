@@ -5,10 +5,12 @@
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
-      "@components/*": ["src/components/*"],
+      "@api/*": ["src/pages/api/*"],
       "@assets/*": ["src/assets/*"],
-      "@layouts/*": ["src/layouts/*"],
       "@collections/*": ["src/collections/*"],
+      "@components/*": ["src/components/*"],
+      "@layouts/*": ["src/layouts/*"],
+      "@public/*": ["public/*"],
       "@utils/*": ["src/utils/*"]
     }
   }

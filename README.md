@@ -19,9 +19,11 @@
 
 说明：
 
-- 端点文件名带 `.json` 后缀，静态托管（GitHub Pages）据此返回正确的 `Content-Type: application/json`。
+- 端点文件名带 `.json` 后缀，静态托管据此返回正确的 `Content-Type: application/json`（Netlify 实测已生效）。
 - 数据全部在构建期生成，无运行时依赖；字段变更随仓库提交生效。
-- 跨域调用需在托管层（如 Cloudflare Worker / CDN 规则）追加 `Access-Control-Allow-Origin` 响应头，GitHub Pages 本身不支持自定义响应头。
+- 跨域响应头由 `public/_headers` 提供（Netlify / Cloudflare Pages 生效，GitHub Pages 忽略）：`Access-Control-Allow-Origin: *`。
+- 已知限制：`_headers` 不能合成 `OPTIONS` 预检响应；普通 GET 不触发预检可直接使用，若客户端带自定义请求头触发预检则需改用 Netlify Edge Function / Cloudflare Worker。
+- 部署：主部署在 Netlify（项目 `yansongda`，PR 自动生成 Deploy Preview）；Cloudflare Pages 与 GitHub Pages 为冗余部署。
 
 ## License
 

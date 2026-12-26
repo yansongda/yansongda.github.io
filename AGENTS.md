@@ -1,6 +1,6 @@
 # AGENTS.md
 
-本仓库是 yansongda 的个人博客：Astro 静态站点，部署到 GitHub Pages（https://yansongda.cn）。
+本仓库是 yansongda 的个人博客：Astro 静态站点，主部署在 Netlify（项目 `yansongda`，PR 自动生成 Deploy Preview）；Cloudflare Pages 与 GitHub Pages 为冗余部署。
 
 ## 技术栈与命令
 
@@ -8,7 +8,7 @@
 - 包管理器仅用 bun（`packageManager: bun@1.5.0`），不要用 npm/pnpm/yarn，不要引入其他锁文件
 - `bun dev` / `bun build`（= `astro check && astro build`）/ `bun preview`
 - `bun run ci`（lint --fix + fmt）/ `bun run ci:check`（提交前必跑；prettier 会格式化并排序 import）
-- 无测试套件，改动验证 = `bun build` + `bun run ci:check`（改了 API 还要检查 `dist/api/*.json`）
+- 无测试套件，改动验证 = `bun build` + `bun run ci:check`（改了 API 还要检查 `dist/api/*.json`；改了端点或 `public/_headers` 需在 Deploy Preview 上用 `curl -I` 核对响应头）
 
 ## 目录结构
 
@@ -33,6 +33,6 @@
 - `experimental_AstroContainer` 是 Astro 实验 API，升级 Astro 大版本时需回归 `/api/posts/detail/<id>.json`
 - 站点域名来自 `astro.config.mjs` 的 `site`，除兜底外不要在代码里写死
 - 样式用 Tailwind 原子类 + `dark:` 暗色变体，沿用现有视觉风格
-- 站外消费端点，CORS 只能在托管层（Cloudflare）配置，仓库内无法设置响应头
+- 站外消费端点，跨域响应头在 `public/_headers` 维护（Netlify / Cloudflare Pages 生效，GitHub Pages 忽略）；`_headers` 只能加响应头，不能合成 `OPTIONS` 预检响应
 - 提交信息用中文 + Conventional Commits（`feat:` / `fix:` / `chore:` …），一次提交聚焦一件事；PR 合并由人工执行
 - 仓库文档、注释、提交信息统一使用中文

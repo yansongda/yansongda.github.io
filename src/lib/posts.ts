@@ -1,6 +1,4 @@
 import { formatDate } from "@utils/date";
-import { json } from "@utils/response";
-import type { APIRoute } from "astro";
 import { type CollectionEntry, getCollection } from "astro:content";
 
 export type PostEntry = CollectionEntry<"posts">;
@@ -20,6 +18,7 @@ export interface PostSummary {
   description: string;
   date: string;
   categories: string[];
+  link: string;
 }
 
 const sortByDateDesc = <T extends PostEntry>(posts: T[]): T[] =>
@@ -42,19 +41,14 @@ export const getPosts = async (): Promise<Post[]> => {
   }));
 };
 
-export const toPostSummary = (post: Post): PostSummary => ({
+export const toPostSummary = (post: Post, site: URL): PostSummary => ({
   id: post.id,
   title: post.title,
   description: post.description,
   date: formatDate(post.date),
   categories: post.categories,
+  link: new URL(post.link, site).toString(),
 });
 
-export const getPostSummaries = async (): Promise<PostSummary[]> =>
-  (await getPosts()).map(toPostSummary);
-
-export const GET: APIRoute = async () => {
-  const data: PostSummary[] = await getPostSummaries();
-
-  return json(data);
-};
+export const getPostSummaries = async (site: URL): Promise<PostSummary[]> =>
+  (await getPosts()).map((post) => toPostSummary(post, site));

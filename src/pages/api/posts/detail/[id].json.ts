@@ -1,4 +1,4 @@
-import type { PostEntry } from "@api/posts/list";
+import type { PostEntry } from "@lib/posts";
 import { formatDate } from "@utils/date";
 import { absoluteHtmlUrls, json, resolveSite } from "@utils/response";
 import type { APIRoute, GetStaticPaths } from "astro";
@@ -11,6 +11,7 @@ export interface PostDetail {
   description: string;
   date: string;
   categories: string[];
+  link: string;
   html: string;
 }
 
@@ -31,6 +32,7 @@ export const GET: APIRoute<Props> = async ({ props, site }) => {
   const { post } = props;
   const base = resolveSite(site);
   const { Content } = await render(post);
+  // experimental_AstroContainer 为 Astro 实验性 API，升级大版本时需回归此端点
   const container = await AstroContainer.create();
   const html = await container.renderToString(Content);
   const data: PostDetail = {
@@ -39,6 +41,7 @@ export const GET: APIRoute<Props> = async ({ props, site }) => {
     description: post.data.description,
     date: formatDate(post.data.date),
     categories: post.data.categories,
+    link: new URL(`/post/${post.id}`, base).toString(),
     html: absoluteHtmlUrls(html, base),
   };
 

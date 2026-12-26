@@ -1,9 +1,7 @@
-import { getPosts } from "@api/posts/list";
 import openSource from "@collections/open-source.json";
 import raw from "@collections/profile.json";
+import { getPosts } from "@lib/posts";
 import { imageByPath } from "@utils/images";
-import { json, resolveSite } from "@utils/response";
-import type { APIRoute } from "astro";
 
 export interface SiteProfile {
   name: string;
@@ -35,7 +33,9 @@ export interface Site {
   stats: Stat[];
 }
 
-export const profile = raw as SiteProfile;
+const profileData: SiteProfile = raw;
+
+export const profile = profileData;
 
 export const avatarImage = () => imageByPath(profile.avatar);
 export const donateImage = () => imageByPath(profile.donate);
@@ -68,14 +68,4 @@ export const getStats = async (): Promise<Stat[]> => {
     { value: `${openSource.length}+`, label: "开源项目" },
     { value: profile.stats.stars, label: "全网 Stars" },
   ];
-};
-
-export const GET: APIRoute = async ({ site }) => {
-  const base = resolveSite(site);
-  const data: Site = {
-    profile: publicProfile(base),
-    stats: await getStats(),
-  };
-
-  return json(data);
 };

@@ -1,6 +1,6 @@
 ---
 import { render } from "astro:content";
-import { getSortedPostEntries } from "@api/posts/list";
+import { getSortedPostEntries } from "@lib/posts";
 import Layout from "@layouts/post.astro";
 
 export async function getStaticPaths() {

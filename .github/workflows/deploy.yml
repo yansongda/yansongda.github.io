@@ -21,7 +21,6 @@ jobs:
         with:
           path: .
           package-manager: bun@latest
-          # node-version: 22 # The specific version of Node that should be used to build your site. Defaults to 18. (optional)
 
   deploy:
     needs: build

@@ -1,6 +1,6 @@
 ---
-import type { Post } from "@utils/post";
-import post from "@utils/post";
+import { getPosts, type Post } from "@lib/posts";
+import { formatDate } from "@utils/date";
 
 interface Props {
   posts?: Post[];
@@ -9,16 +9,11 @@ interface Props {
 
 let { posts, count } = Astro.props;
 
-posts = posts || (await post.all());
+posts = posts || (await getPosts());
 
 if (count) {
   posts = posts.slice(0, count);
 }
-
-const formatDate = (date: Date) =>
-  `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(
-    date.getDate(),
-  ).padStart(2, "0")}`;
 ---
 
 {posts.map((post) => {

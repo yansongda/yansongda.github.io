@@ -1,8 +1,10 @@
 ---
+import { profile } from "@lib/site";
 import Button from "@components/button.astro";
 import Posts from "@components/posts.astro";
 
-const feed = "https://yansongda.cn/rss.xml";
+const site = Astro.site ?? new URL("https://yansongda.cn");
+const feed = new URL(profile.rss, site).toString();
 ---
 
 <section class="max-w-4xl mx-auto px-7 lg:px-0">
